@@ -91,12 +91,13 @@
         <section id="contact" class="card">
             <h2>Contact Us</h2>
             <p>በቀጥታ መልዕክት ለመላክ ከታች ያለውን ቅጽ ይሙሉ፦</p>
-            <form id="contactForm" class="contact-form">
-                <input type="text" id="senderName" placeholder="ሙሉ ስምዎ" required>
-                <input type="email" id="senderEmail" placeholder="ኢሜይልዎ" required>
-                <textarea id="senderMessage" rows="4" placeholder="መልዕክትዎን እዚህ ይጻፉ..." required></textarea>
-                <button type="submit">መልዕክት ላክ (Send Message)</button>
-            </form>
+            <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="97282945-165d-440b-b8c6-caadc5c47114">
+    <input type="text" id="senderName" name="name" placeholder="ሙሉ ስምዎ" required>
+    <input type="email" id="senderEmail" name="email" placeholder="ኢሜይልዎ" required>
+    <textarea id="senderMessage" name="message" rows="4" placeholder="መልዕክትዎን እዚህ ይጻፉ..." required></textarea>
+    <button type="submit">መልዕክት ላክ (Send Message)</button>
+</form>
             <p id="contactStatus" class="status-msg"></p>
         </section>
     </div>
